@@ -1,5 +1,8 @@
 # panw-api-ollama
 
+> [!WARNING]
+> **This repository is archived and no longer maintained.** It is kept read-only for reference. No further releases, fixes, or support.
+
 ![file](https://github.com/user-attachments/assets/b54e6622-97e7-4ef8-8cd7-09dd2c5d89f3)
 
 A proxy that sits in front of [Ollama](https://ollama.com/) and sends prompts and responses to the Palo Alto Networks Prisma AIRS AI Runtime API (API Intercept) for scanning before they reach the model or the user.
